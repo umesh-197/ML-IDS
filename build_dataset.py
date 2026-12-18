@@ -1,11 +1,9 @@
 """
 Build a labelled flow dataset from live traffic on this Mac, using the SAME
 Python feature extractor the Live Monitor uses, so training and detection agree.
-
 Phases (each captured on en0 and labelled):
   BENIGN    - this Mac's own normal outbound browsing (HTTPS to real sites)
   PortScan  - nmap TCP connect scans run FROM Kali against this Mac
-
 Captured flows are mapped to the 78-feature training schema and written, with a
 Label column, to dataset.csv in the current directory.
 """
